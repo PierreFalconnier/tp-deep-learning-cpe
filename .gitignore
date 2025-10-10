@@ -5,6 +5,7 @@ build/
 dist/
 wheels/
 *.egg-info
+02_Classification_pytorch_complete.ipynb
 
 # Virtual environments
 .venv
